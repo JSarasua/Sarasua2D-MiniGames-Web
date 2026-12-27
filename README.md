@@ -1,0 +1,56 @@
+# Mini Games
+
+Two team games that run in the browser. **[Play here](https://jsarasua.github.io/Sarasua2D-MiniGames-Web/)**,
+on a computer with a mouse. Nothing to install and no account.
+
+- **Hero Line Wars**: lead a hero, hold your lane, and send enemies down the other team's.
+- **Stronghold**: build towers against marchers, and send your own.
+
+Play alone with computer players, or with up to 15 others.
+
+## Playing with friends
+
+1. Pick a game, then press **Host online**. You get a code of four letters.
+2. The others pick the same game, type the code and press **Join**.
+3. Everyone picks a side, and the host starts. The computer plays the empty places.
+
+Whoever leaves can come back with the same code. If it says that a room has another version, everyone
+should refresh the page.
+
+## Hero Line Wars
+
+| | |
+|---|---|
+| Right-click | Walk there, or attack |
+| `Q` `W` `E` `R` | Use an ability, then left-click a target if it needs one |
+| `O`, then an ability or `T` | Learn it, or a little of every attribute |
+| `0`, or **Send enemies** | Enemies to send. Each raises your income for good |
+| `Tab`, or a click on a shop | Buy items and training while your hero is near |
+| `1` to `6` | Use an item |
+| `A` / `S` / `H` | Attack on the way / stop / hold |
+| `Space` | Back to your hero |
+
+## Stronghold
+
+| | |
+|---|---|
+| `Z`, or **Send** | Send a marcher. Each raises your income for good |
+| `X`, or **Raise** | Better stronghold, marchers and towers |
+| A tower button, then a free place | Build it |
+| Click a tower | Upgrade or remove it |
+
+## Credits
+
+Made by JSarasua. The font and every shape are drawn by the game itself: there is no art or sound from
+anyone else.
+
+It is built with, and contains parts of:
+
+| | License |
+|---|---|
+| [Emscripten](https://emscripten.org) | [MIT or University of Illinois/NCSA](licenses/emscripten.txt) |
+| [musl](https://musl.libc.org) | [MIT](licenses/musl.txt) |
+| [LLVM libc++ and compiler-rt](https://llvm.org) | [Apache 2.0 with LLVM exceptions](licenses/llvm.txt) |
+| [stb_image and stb_image_write](https://github.com/nothings/stb) | [MIT or public domain](licenses/stb.txt) |
+
+The games themselves are free to play here. Their code is not open source.
