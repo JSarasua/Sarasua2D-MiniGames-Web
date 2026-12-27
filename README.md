@@ -9,7 +9,11 @@ on a computer with a mouse. Nothing to install and no account.
 Play alone with computer players, or with up to 15 others.
 
 Every match starts with 20 seconds to look around, learn an ability and shop. Press `Enter` to start sooner:
-online, once everyone has. `Escape` opens a menu with the size of the interface and the way out.
+online, once everyone has. Nobody can send anyone in the first 20 seconds after that. `Escape` opens a menu with the size of the interface and the way out.
+
+The page records how matches go, to balance the games: the heroes, levels, items, abilities, income, how
+long it took and who won. It records no names, addresses or room codes. **Stop recording** in the first menu turns
+it off.
 
 ## Playing with friends
 
@@ -31,7 +35,9 @@ should refresh the page.
 | `Tab`, or a click on a shop | Buy items and training while your hero is near |
 | `1` to `6` | Use an item |
 | `A` / `S` / `H` | Attack on the way / stop / hold |
-| `Space` | Back to your hero |
+| `9`, or **Team** | Your teammates' level, income, kills and deaths |
+| Mouse over a stat | What it does for your hero |
+| `Space` | Back to your hero. Hold it to stay with them |
 
 ## Stronghold
 
