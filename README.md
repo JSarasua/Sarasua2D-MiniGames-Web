@@ -34,9 +34,11 @@ should refresh the page.
 | `0`, or **Send enemies** | Enemies to send. Each raises your income for good |
 | `Tab`, or a click on a shop | Buy items and training while your hero is near |
 | `1` to `6` | Use an item |
+| Right-click an item while a shop is open | Sell it |
 | `A` / `S` / `H` | Attack on the way / stop / hold |
 | `9`, or **Team** | Your teammates' level, income, kills and deaths |
 | Mouse over a stat | What it does for your hero |
+| `W` `A` `S` `D`, once chosen in the menu | Move the camera. Abilities are on `Q` `E` `R` `F` then, attack on `G` and stop on `,` |
 | `Space` | Back to your hero. Hold it to stay with them |
 
 ## Stronghold
