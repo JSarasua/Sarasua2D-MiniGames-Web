@@ -8,6 +8,9 @@ on a computer with a mouse. Nothing to install and no account.
 
 Play alone with computer players, or with up to 15 others.
 
+Every match starts with 20 seconds to look around, learn an ability and shop. Press `Enter` to start sooner:
+online, once everyone has. `Escape` opens a menu with the size of the interface and the way out.
+
 ## Playing with friends
 
 1. Pick a game, then press **Host online**. You get a code of four letters.
@@ -23,7 +26,7 @@ should refresh the page.
 |---|---|
 | Right-click | Walk there, or attack |
 | `Q` `W` `E` `R` | Use an ability, then left-click a target if it needs one |
-| `O`, then an ability or `T` | Learn it, or a little of every attribute |
+| `O`, then an ability or `T` | Learn it, or a little of every attribute, until your points are spent |
 | `0`, or **Send enemies** | Enemies to send. Each raises your income for good |
 | `Tab`, or a click on a shop | Buy items and training while your hero is near |
 | `1` to `6` | Use an item |
