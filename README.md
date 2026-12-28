@@ -69,6 +69,10 @@ The sounds are by [Kenney](https://kenney.nl), [rubberduck](https://opengameart.
 [StarNinjas](https://opengameart.org/users/starninjas) and [artisticdude](https://opengameart.org/users/artisticdude),
 from [OpenGameArt.org](https://opengameart.org), under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
+The music is Another August, Lifewave 2k, November Snow and Vaporware by The Cynic Project
+([cynicmusic.com](https://cynicmusic.com), [pixelsphere.org](https://pixelsphere.org)), from
+[OpenGameArt.org](https://opengameart.org/users/cynicmusic) and also under CC0.
+
 It is built with, and contains parts of:
 
 | | License |
