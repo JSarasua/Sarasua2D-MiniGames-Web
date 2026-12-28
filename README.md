@@ -37,7 +37,8 @@ should refresh the page.
 | Right-click an item while a shop is open | Sell it |
 | `A` / `S` / `H` | Attack on the way / stop / hold |
 | `9`, or **Team** | Your teammates' level, income, kills and deaths |
-| Mouse over a stat | What it does for your hero |
+| Mouse over an ability, item, stat or enemy | What it does. Hold `Shift` for the details, or always show them, in the `Escape` menu |
+| Click beside an open shop | Close it |
 | `W` `A` `S` `D`, once chosen in the menu | Move the camera. Abilities are on `Q` `E` `R` `F` then, attack on `G` and stop on `,` |
 | `Space` | Back to your hero. Hold it to stay with them |
 
@@ -52,8 +53,11 @@ should refresh the page.
 
 ## Credits
 
-Made by JSarasua. The font and every shape are drawn by the game itself: there is no art or sound from
-anyone else.
+Made by JSarasua. The font, heroes, enemies and everything in the world are drawn by the game itself.
+
+The icons are from [game-icons.net](https://game-icons.net), made by [Lorc](https://lorcblog.blogspot.com) and
+[Delapouite](https://delapouite.com), under [Creative Commons BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+([what came with them](licenses/game-icons.txt)). The game recolors them and leaves out their background.
 
 It is built with, and contains parts of:
 
