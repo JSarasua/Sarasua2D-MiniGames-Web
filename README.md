@@ -65,6 +65,10 @@ The icons are from [game-icons.net](https://game-icons.net), made by [Lorc](http
 [Delapouite](https://delapouite.com), under [Creative Commons BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 ([what came with them](licenses/game-icons.txt)). The game recolors them and leaves out their background.
 
+The sounds are by [Kenney](https://kenney.nl), [rubberduck](https://opengameart.org/users/rubberduck),
+[StarNinjas](https://opengameart.org/users/starninjas) and [artisticdude](https://opengameart.org/users/artisticdude),
+from [OpenGameArt.org](https://opengameart.org), under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
 It is built with, and contains parts of:
 
 | | License |
@@ -73,5 +77,7 @@ It is built with, and contains parts of:
 | [musl](https://musl.libc.org) | [MIT](licenses/musl.txt) |
 | [LLVM libc++ and compiler-rt](https://llvm.org) | [Apache 2.0 with LLVM exceptions](licenses/llvm.txt) |
 | [stb_image and stb_image_write](https://github.com/nothings/stb) | [MIT or public domain](licenses/stb.txt) |
+| [stb_vorbis](https://github.com/nothings/stb) | [MIT or public domain](licenses/stb-vorbis.txt) |
+| [miniaudio](https://miniaud.io) | [MIT No Attribution or public domain](licenses/miniaudio.txt) |
 
 The games themselves are free to play here. Their code is not open source.
