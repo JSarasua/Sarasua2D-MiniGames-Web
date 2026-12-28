@@ -26,6 +26,9 @@ should refresh the page.
 
 ## Hero Line Wars
 
+The third page of enemies ends in game enders, which take most of a team's lives if they get through. After 40 minutes
+all enemies get stronger every minute.
+
 | | |
 |---|---|
 | Right-click | Walk there, or attack |
