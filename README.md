@@ -12,7 +12,8 @@ Every match starts with 20 seconds to look around, learn an ability and shop. Pr
 online, once everyone has. Nobody can send anyone in the first 20 seconds after that. `Escape` opens a menu with the size of the interface and the way out.
 
 The page records how matches go, to balance the games: the heroes, levels, items, abilities, income, how
-long it took and who won. It records no names, addresses or room codes. **Stop recording** in the first menu turns
+long it took and who won. It records no names, addresses or room codes. After a match you can also write a comment, which is only
+kept once you press Send. **Stop recording** in the first menu turns
 it off.
 
 ## Playing with friends
