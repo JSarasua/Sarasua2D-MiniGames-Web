@@ -36,7 +36,9 @@ should refresh the page.
 | `1` to `6` | Use an item |
 | Right-click an item while a shop is open | Sell it |
 | `A` / `S` / `H` | Attack on the way / stop / hold |
-| `9`, or **Team** | Your teammates' level, income, kills and deaths |
+| `9`, or **Team** | Your teammates' level, income, kills and deaths, and how their income grew |
+| Click a teammate's hero | Look at their stats, abilities and items |
+| `Shift`-click Attributes | Spare points go there by themselves |
 | Mouse over an ability, item, stat or enemy | What it does. Hold `Shift` for the details, or always show them, in the `Escape` menu |
 | Click beside an open shop | Close it |
 | `W` `A` `S` `D`, once chosen in the menu | Move the camera. Abilities are on `Q` `E` `R` `F` then, attack on `G` and stop on `,` |
