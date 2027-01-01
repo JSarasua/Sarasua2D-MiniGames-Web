@@ -59,11 +59,14 @@ all enemies get stronger every minute.
 
 ## Credits
 
-Made by JSarasua. The font, heroes, enemies and everything in the world are drawn by the game itself.
+Made by JSarasua. The font, heroes, most enemies and everything in the world are drawn by the game itself.
 
 The icons are from [game-icons.net](https://game-icons.net), made by [Lorc](https://lorcblog.blogspot.com) and
 [Delapouite](https://delapouite.com), under [Creative Commons BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 ([what came with them](licenses/game-icons.txt)). The game recolors them and leaves out their background.
+
+The bosses of Angel Arena are pictures by the artists of [Dungeon Crawl Stone Soup](https://crawl.develz.org), from
+[github.com/crawl/tiles](https://github.com/crawl/tiles), under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 The sounds are by [Kenney](https://kenney.nl), [rubberduck](https://opengameart.org/users/rubberduck),
 [StarNinjas](https://opengameart.org/users/starninjas), [artisticdude](https://opengameart.org/users/artisticdude),
